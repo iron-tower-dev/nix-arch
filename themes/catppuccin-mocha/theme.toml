@@ -1,0 +1,48 @@
+[metadata]
+name = "Catppuccin Mocha"
+variant = "dark"
+author = "Catppuccin"
+
+[colors]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+accent = "#89b4fa"
+border = "#89b4fa"
+border_inactive = "#45475a"
+selection = "#45475a"
+comment = "#6c7086"
+error = "#f38ba8"
+warning = "#fab387"
+success = "#a6e3a1"
+
+[colors.terminal]
+color0 = "#45475a"   # black (surface1)
+color1 = "#f38ba8"   # red
+color2 = "#a6e3a1"   # green
+color3 = "#f9e2af"   # yellow
+color4 = "#89b4fa"   # blue
+color5 = "#f5c2e7"   # magenta (pink)
+color6 = "#94e2d5"   # cyan (teal)
+color7 = "#bac2de"   # white (subtext1)
+color8 = "#585b70"   # bright black (surface2)
+color9 = "#f38ba8"   # bright red
+color10 = "#a6e3a1"  # bright green
+color11 = "#f9e2af"  # bright yellow
+color12 = "#89b4fa"  # bright blue
+color13 = "#f5c2e7"  # bright magenta (pink)
+color14 = "#94e2d5"  # bright cyan (teal)
+color15 = "#a6adc8"  # bright white (subtext0)
+
+[cursor]
+name = "Bibata-Modern-Ice"
+size = 24
+
+[fonts]
+monospace = "JetBrainsMono Nerd Font"
+sans = "Inter"
+serif = "Noto Serif"
+size = 11
+
+[gtk]
+theme = "catppuccin-mocha-blue-standard+default"
+icon_theme = "Papirus-Dark"

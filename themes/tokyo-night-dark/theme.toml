@@ -1,0 +1,48 @@
+[metadata]
+name = "Tokyo Night"
+variant = "dark"
+author = "enkia"
+
+[colors]
+background = "#1a1b26"
+foreground = "#c0caf5"
+accent = "#7aa2f7"
+border = "#7aa2f7"
+border_inactive = "#292e42"
+selection = "#283457"
+comment = "#565f89"
+error = "#f7768e"
+warning = "#e0af68"
+success = "#9ece6a"
+
+[colors.terminal]
+color0 = "#15161e"   # black (bg_dark)
+color1 = "#f7768e"   # red
+color2 = "#9ece6a"   # green
+color3 = "#e0af68"   # yellow
+color4 = "#7aa2f7"   # blue
+color5 = "#bb9af7"   # magenta (purple)
+color6 = "#7dcfff"   # cyan
+color7 = "#a9b1d6"   # white (fg_dark)
+color8 = "#414868"   # bright black (terminal_black)
+color9 = "#f7768e"   # bright red
+color10 = "#9ece6a"  # bright green
+color11 = "#e0af68"  # bright yellow
+color12 = "#7aa2f7"  # bright blue
+color13 = "#bb9af7"  # bright magenta (purple)
+color14 = "#7dcfff"  # bright cyan
+color15 = "#c0caf5"  # bright white (fg)
+
+[cursor]
+name = "Bibata-Modern-Ice"
+size = 24
+
+[fonts]
+monospace = "JetBrainsMono Nerd Font"
+sans = "Inter"
+serif = "Noto Serif"
+size = 11
+
+[gtk]
+theme = "Tokyonight-Dark"
+icon_theme = "Papirus-Dark"

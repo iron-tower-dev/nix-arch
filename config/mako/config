@@ -1,0 +1,29 @@
+# Mako notification daemon configuration
+# Gyst Nix Arch - Notification Settings
+# Theme colors are applied via theme-switcher
+
+# Position and layout
+anchor=top-right
+max-visible=5
+
+# Timing
+default-timeout=5000
+
+# Appearance
+font=JetBrainsMono Nerd Font 11
+background-color=#1e1e2e
+text-color=#cdd6f4
+border-color=#89b4fa
+border-size=2
+border-radius=8
+padding=12
+margin=10
+width=350
+
+# Icons
+icons=1
+max-icon-size=48
+
+# Behavior
+sort=-time
+layer=overlay

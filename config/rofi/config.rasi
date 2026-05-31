@@ -1,0 +1,27 @@
+/* Rofi Configuration */
+/* Gyst Nix Arch - Application Launcher */
+
+configuration {
+    /* General settings */
+    modi: "drun,window,run";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    terminal: "kitty";
+    drun-display-format: "{name}";
+
+    /* Display settings */
+    display-drun: "Apps";
+    display-window: "Windows";
+    display-run: "Run";
+
+    /* Matching */
+    matching: "fuzzy";
+    sort: true;
+    sorting-method: "fzf";
+
+    /* Keybindings within Rofi */
+    kb-cancel: "Escape,Super+d";
+}
+
+/* Import theme */
+@theme "theme.rasi"

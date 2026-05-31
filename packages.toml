@@ -1,0 +1,82 @@
+# packages.toml - Package registry for gyst-nix-arch
+
+[nix.window-manager]
+packages = ["hyprland", "hyprpaper"]
+description = "Wayland compositor and wallpaper daemon"
+
+[nix.terminal]
+packages = ["kitty"]
+description = "GPU-accelerated terminal emulator"
+
+[nix.editor]
+packages = ["neovim"]
+description = "Extensible text editor"
+
+[nix.launcher]
+packages = ["rofi-wayland"]
+description = "Application launcher for Wayland"
+
+[nix.bar]
+packages = ["waybar"]
+description = "Wayland status bar"
+
+[nix.notifications]
+packages = ["mako"]
+description = "Notification daemon"
+
+[nix.screenshot]
+packages = ["grimblast", "wl-clipboard"]
+description = "Screenshot and clipboard tools"
+
+[nix.clipboard]
+packages = ["cliphist"]
+description = "Clipboard history manager"
+
+[nix.lock]
+packages = ["hyprlock", "hypridle"]
+description = "Screen lock and idle daemon"
+
+[nix.file-manager]
+packages = ["xfce.thunar"]
+description = "Graphical file manager"
+
+[nix.fonts]
+packages = ["nerd-fonts.jetbrains-mono"]
+description = "Patched programming font"
+
+[nix.themes]
+packages = ["papirus-icon-theme", "bibata-cursors"]
+description = "Icon theme and cursor theme"
+
+[pacman.audio]
+packages = ["pipewire", "wireplumber", "pipewire-pulse", "pipewire-alsa"]
+reason = "Requires systemd user services for audio routing"
+services = ["pipewire.service", "wireplumber.service"]
+service_type = "user"
+
+[pacman.network]
+packages = ["networkmanager"]
+reason = "Requires systemd service for network management and D-Bus integration"
+services = ["NetworkManager.service"]
+service_type = "system"
+
+[pacman.bluetooth]
+packages = ["bluez", "bluez-utils", "blueman"]
+reason = "Requires kernel module (btusb) and systemd service"
+services = ["bluetooth.service"]
+service_type = "system"
+kernel_modules = ["btusb"]
+
+[pacman.keychain]
+packages = ["gnome-keyring"]
+reason = "Requires PAM integration for automatic unlock on login"
+
+[pacman.power]
+packages = ["tlp"]
+reason = "Requires systemd service for power management"
+services = ["tlp.service"]
+service_type = "system"
+
+[pacman.portals]
+packages = ["xdg-desktop-portal-hyprland", "xdg-desktop-portal-gtk"]
+reason = "Requires D-Bus activation and systemd user service"

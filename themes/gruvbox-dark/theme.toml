@@ -1,0 +1,48 @@
+[metadata]
+name = "Gruvbox Dark"
+variant = "dark"
+author = "morhetz"
+
+[colors]
+background = "#282828"
+foreground = "#ebdbb2"
+accent = "#458588"
+border = "#458588"
+border_inactive = "#3c3836"
+selection = "#3c3836"
+comment = "#928374"
+error = "#cc241d"
+warning = "#d79921"
+success = "#98971a"
+
+[colors.terminal]
+color0 = "#282828"   # black (bg)
+color1 = "#cc241d"   # red
+color2 = "#98971a"   # green
+color3 = "#d79921"   # yellow
+color4 = "#458588"   # blue
+color5 = "#b16286"   # magenta (purple)
+color6 = "#689d6a"   # cyan (aqua)
+color7 = "#a89984"   # white (fg4)
+color8 = "#928374"   # bright black (gray)
+color9 = "#fb4934"   # bright red
+color10 = "#b8bb26"  # bright green
+color11 = "#fabd2f"  # bright yellow
+color12 = "#83a598"  # bright blue
+color13 = "#d3869b"  # bright magenta (purple)
+color14 = "#8ec07c"  # bright cyan (aqua)
+color15 = "#ebdbb2"  # bright white (fg)
+
+[cursor]
+name = "Bibata-Modern-Ice"
+size = 24
+
+[fonts]
+monospace = "JetBrainsMono Nerd Font"
+sans = "Inter"
+serif = "Noto Serif"
+size = 11
+
+[gtk]
+theme = "Gruvbox-Dark"
+icon_theme = "Papirus-Dark"
